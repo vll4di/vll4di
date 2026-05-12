@@ -1,16 +1,24 @@
-## Hi there 👋
+---
 
-<!--
-**vll4di/vll4di** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- 👨🏻‍💻 Interested in networking, cybersecurity, and all things open source.
+- 🐧 Daily driving **Artix Linux** on a ThinkPad P50.
+- 📚 In the process of setting up my homelab.
+- 🛠️ Currently working towards my **Cisco CCNA** and **EC-Co.uncil CEH** certifications.
+- Actively looking for projects to contribute!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tech & Tools
+
+![Linux](https://img.shields.io/badge/Linux-Artix-10A0CC?style=flat&logo=artixlinux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Vim](https://img.shields.io/badge/Editor-Vim-019733?style=flat&logo=vim&logoColor=white)
+
+
+---
+
+## Links
+
+- 🌍 [Personal Website](https://vll4di.github.io)
