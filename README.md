@@ -5,7 +5,7 @@
 - 👨🏻‍💻 Interested in networking, cybersecurity, and all things open source.
 - 🐧 Daily driving **Artix Linux** on a ThinkPad P50.
 - 📚 In the process of setting up my homelab.
-- 🛠️ Currently working towards my **Cisco CCNA** and **EC-Co.uncil CEH** certifications.
+- 🛠️ Currently working towards my **Cisco CCNA** and **EC-Council CEH** certifications.
 - Actively looking for projects to contribute!
 
 ---
